@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Dược phẩm Trung ương 1",
+    "contactPerson": "Nguyễn Văn An",
+    "phone": "0901234567",
+    "email": "contact@tw1.com.vn",
+    "address": "Số 1, Ba Đình, Hà Nội"
+  },
+  {
+    "id": 2,
+    "name": "Công ty cổ phần Traphaco",
+    "contactPerson": "Trần Thị Bình",
+    "phone": "0987654321",
+    "email": "info@traphaco.com.vn",
+    "address": "75 Yên Ninh, Ba Đình, Hà Nội"
+  },
+  {
+    "id": 3,
+    "name": "Dược Hậu Giang",
+    "contactPerson": "Lê Văn Cường",
+    "phone": "0912345678",
+    "email": "support@dhgpharma.com.vn",
+    "address": "288 Bis Nguyễn Văn Cừ, An Hòa, Ninh Kiều, Cần Thơ"
+  }
+] 

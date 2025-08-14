@@ -1,0 +1,327 @@
+[
+  {
+    "id": 1,
+    "date": "2025-04-01T10:00:00.000Z",
+    "items": [
+      { "id": 1, "name": "Paracetamol 500mg", "price": 15000, "quantity": 3 },
+      { "id": 4, "name": "Vitamin C 500mg", "price": 45000, "quantity": 2 }
+    ],
+    "total": 135000
+  },
+  {
+    "id": 2,
+    "date": "2025-04-01T11:30:00.000Z",
+    "items": [
+      { "id": 2, "name": "Amoxicillin 250mg", "price": 35000, "quantity": 2 }
+    ],
+    "total": 70000
+  },
+  {
+    "id": 3,
+    "date": "2025-04-01T14:15:00.000Z",
+    "items": [
+      { "id": 3, "name": "Loratadin 10mg", "price": 20000, "quantity": 5 }
+    ],
+    "total": 100000
+  },
+  {
+    "id": 4,
+    "date": "2025-04-01T16:45:00.000Z",
+    "items": [
+      { "id": 1, "name": "Paracetamol 500mg", "price": 15000, "quantity": 1 },
+      { "id": 3, "name": "Loratadin 10mg", "price": 20000, "quantity": 2 },
+      { "id": 4, "name": "Vitamin C 500mg", "price": 45000, "quantity": 1 }
+    ],
+    "total": 100000
+  },
+  {
+    "id": 5,
+    "date": "2025-04-01T18:00:00.000Z",
+    "items": [
+        { "id": 2, "name": "Amoxicillin 250mg", "price": 35000, "quantity": 1 },
+        { "id": 4, "name": "Vitamin C 500mg", "price": 45000, "quantity": 3 }
+    ],
+    "total": 170000
+  },
+  {
+    "id": 6,
+    "date": "2025-04-01T20:20:00.000Z",
+    "items": [
+        { "id": 1, "name": "Paracetamol 500mg", "price": 15000, "quantity": 4 }
+    ],
+    "total": 60000
+  },
+  {
+    "id": 7,
+    "date": "2025-04-01T21:00:00.000Z",
+    "items": [
+        { "id": 3, "name": "Loratadin 10mg", "price": 20000, "quantity": 3 }
+    ],
+    "total": 60000
+  },
+  {
+    "id": 8,
+    "date": "2025-04-01T22:00:00.000Z",
+    "items": [
+        { "id": 4, "name": "Vitamin C 500mg", "price": 45000, "quantity": 5 }
+    ],
+    "total": 225000
+  },
+  {
+    "id": 9,
+    "date": "2024-06-01T10:20:00.000Z",
+    "items": [
+      { "id": 1, "name": "Paracetamol 500mg", "price": 15000, "quantity": 2 },
+      { "id": 4, "name": "Vitamin C 500mg", "price": 45000, "quantity": 1 }
+    ],
+    "total": 75000
+  },
+  {
+    "id": 10,
+    "date": "2024-06-01T15:45:00.000Z",
+    "items": [
+      { "id": 5, "name": "Berberin 100mg", "price": 18000, "quantity": 3 }
+    ],
+    "total": 54000
+  },
+  {
+    "id": 11,
+    "date": "2024-06-02T09:10:00.000Z",
+    "items": [
+      { "id": 3, "name": "Loratadin 10mg", "price": 20000, "quantity": 1 },
+      { "id": 2, "name": "Amoxicillin 250mg", "price": 35000, "quantity": 2 }
+    ],
+    "total": 90000
+  },
+  {
+    "id": 12,
+    "date": "2024-06-03T11:00:00.000Z",
+    "items": [
+      { "id": 6, "name": "Ibuprofen 400mg", "price": 25000, "quantity": 4 }
+    ],
+    "total": 100000
+  },
+  {
+    "id": 13,
+    "date": "2024-06-03T16:30:00.000Z",
+    "items": [
+      { "id": 8, "name": "Omeprazol 20mg", "price": 55000, "quantity": 1 },
+      { "id": 10, "name": "B Complex", "price": 60000, "quantity": 1 }
+    ],
+    "total": 115000
+  },
+  {
+    "id": 14,
+    "date": "2024-06-04T14:05:00.000Z",
+    "items": [
+      { "id": 7, "name": "Cetirizin 10mg", "price": 22000, "quantity": 2 }
+    ],
+    "total": 44000
+  },
+  {
+    "id": 15,
+    "date": "2024-06-05T18:00:00.000Z",
+    "items": [
+      { "id": 9, "name": "Salbutamol 2mg", "price": 30000, "quantity": 3 },
+      { "id": 4, "name": "Vitamin C 500mg", "price": 45000, "quantity": 2 }
+    ],
+    "total": 180000
+  },
+  {
+    "id": 16,
+    "date": "2024-06-05T20:15:00.000Z",
+    "items": [
+      { "id": 1, "name": "Paracetamol 500mg", "price": 15000, "quantity": 5 }
+    ],
+    "total": 75000
+  },
+  {
+    "id": 17,
+    "date": "2024-06-06T13:25:00.000Z",
+    "items": [
+      { "id": 2, "name": "Amoxicillin 250mg", "price": 35000, "quantity": 1 },
+      { "id": 3, "name": "Loratadin 10mg", "price": 20000, "quantity": 1 }
+    ],
+    "total": 55000
+  },
+  {
+    "id": 18,
+    "date": "2024-06-07T08:50:00.000Z",
+    "items": [
+      { "id": 6, "name": "Ibuprofen 400mg", "price": 25000, "quantity": 2 },
+      { "id": 5, "name": "Berberin 100mg", "price": 18000, "quantity": 2 }
+    ],
+    "total": 86000
+  },
+  {
+    "id": 19,
+    "date": "2024-06-07T19:00:00.000Z",
+    "items": [
+      { "id": 10, "name": "B Complex", "price": 60000, "quantity": 1 }
+    ],
+    "total": 60000
+  },
+  {
+    "id": 20,
+    "date": "2024-07-01T09:30:00.000Z",
+    "items": [
+      { "id": 2, "name": "Amoxicillin 250mg", "price": 35000, "quantity": 2 },
+      { "id": 8, "name": "Omeprazol 20mg", "price": 55000, "quantity": 1 }
+    ],
+    "total": 125000
+  },
+  {
+    "id": 21,
+    "date": "2024-07-02T12:00:00.000Z",
+    "items": [
+      { "id": 7, "name": "Cetirizin 10mg", "price": 22000, "quantity": 3 }
+    ],
+    "total": 66000
+  },
+  {
+    "id": 22,
+    "date": "2024-07-02T17:20:00.000Z",
+    "items": [
+      { "id": 1, "name": "Paracetamol 500mg", "price": 15000, "quantity": 4 },
+      { "id": 9, "name": "Salbutamol 2mg", "price": 30000, "quantity": 1 }
+    ],
+    "total": 90000
+  },
+  {
+    "id": 23,
+    "date": "2024-07-03T10:00:00.000Z",
+    "items": [
+      { "id": 4, "name": "Vitamin C 500mg", "price": 45000, "quantity": 2 }
+    ],
+    "total": 90000
+  },
+  {
+    "id": 24,
+    "date": "2024-07-04T14:50:00.000Z",
+    "items": [
+      { "id": 3, "name": "Loratadin 10mg", "price": 20000, "quantity": 2 },
+      { "id": 5, "name": "Berberin 100mg", "price": 18000, "quantity": 1 }
+    ],
+    "total": 58000
+  },
+  {
+    "id": 25,
+    "date": "2024-07-05T11:15:00.000Z",
+    "items": [
+      { "id": 10, "name": "B Complex", "price": 60000, "quantity": 2 }
+    ],
+    "total": 120000
+  },
+  {
+    "id": 26,
+    "date": "2024-07-05T16:00:00.000Z",
+    "items": [
+      { "id": 6, "name": "Ibuprofen 400mg", "price": 25000, "quantity": 3 }
+    ],
+    "total": 75000
+  },
+  {
+    "id": 27,
+    "date": "2024-07-06T19:45:00.000Z",
+    "items": [
+      { "id": 1, "name": "Paracetamol 500mg", "price": 15000, "quantity": 1 },
+      { "id": 2, "name": "Amoxicillin 250mg", "price": 35000, "quantity": 1 },
+      { "id": 3, "name": "Loratadin 10mg", "price": 20000, "quantity": 1 }
+    ],
+    "total": 70000
+  },
+  {
+    "id": 28,
+    "date": "2024-07-07T21:00:00.000Z",
+    "items": [
+      { "id": 4, "name": "Vitamin C 500mg", "price": 45000, "quantity": 3 }
+    ],
+    "total": 135000
+  },
+  {
+    "id": 29,
+    "date": "2024-07-08T10:10:00.000Z",
+    "items": [
+      { "id": 8, "name": "Omeprazol 20mg", "price": 55000, "quantity": 2 }
+    ],
+    "total": 110000
+  },
+  {
+    "id": 30,
+    "date": "2024-07-08T15:20:00.000Z",
+    "items": [
+      { "id": 5, "name": "Berberin 100mg", "price": 18000, "quantity": 4 }
+    ],
+    "total": 72000
+  },
+  {
+    "id": 31,
+    "date": "2024-07-09T09:00:00.000Z",
+    "items": [
+      { "id": 1, "name": "Paracetamol 500mg", "price": 15000, "quantity": 3 },
+      { "id": 6, "name": "Ibuprofen 400mg", "price": 25000, "quantity": 2 }
+    ],
+    "total": 95000
+  },
+  {
+    "id": 32,
+    "date": "2024-07-10T11:45:00.000Z",
+    "items": [
+      { "id": 9, "name": "Salbutamol 2mg", "price": 30000, "quantity": 1 }
+    ],
+    "total": 30000
+  },
+  {
+    "id": 33,
+    "date": "2024-07-10T18:30:00.000Z",
+    "items": [
+      { "id": 7, "name": "Cetirizin 10mg", "price": 22000, "quantity": 2 },
+      { "id": 10, "name": "B Complex", "price": 60000, "quantity": 1 }
+    ],
+    "total": 104000
+  },
+  {
+    "id": 34,
+    "date": "2024-07-11T13:00:00.000Z",
+    "items": [
+      { "id": 3, "name": "Loratadin 10mg", "price": 20000, "quantity": 5 }
+    ],
+    "total": 100000
+  },
+  {
+    "id": 35,
+    "date": "2024-07-12T16:15:00.000Z",
+    "items": [
+      { "id": 2, "name": "Amoxicillin 250mg", "price": 35000, "quantity": 3 }
+    ],
+    "total": 105000
+  },
+  {
+    "id": 36,
+    "date": "2024-07-12T20:00:00.000Z",
+    "items": [
+      { "id": 4, "name": "Vitamin C 500mg", "price": 45000, "quantity": 4 },
+      { "id": 1, "name": "Paracetamol 500mg", "price": 15000, "quantity": 2 }
+    ],
+    "total": 210000
+  },
+  {
+    "id": 37,
+    "date": "2024-07-13T09:50:00.000Z",
+    "items": [
+      { "id": 5, "name": "Berberin 100mg", "price": 18000, "quantity": 1 },
+      { "id": 8, "name": "Omeprazol 20mg", "price": 55000, "quantity": 1 }
+    ],
+    "total": 73000
+  },
+  {
+    "id": 38,
+    "date": "2024-07-14T12:30:00.000Z",
+    "items": [
+      { "id": 6, "name": "Ibuprofen 400mg", "price": 25000, "quantity": 1 },
+      { "id": 7, "name": "Cetirizin 10mg", "price": 22000, "quantity": 1 },
+      { "id": 9, "name": "Salbutamol 2mg", "price": 30000, "quantity": 1 }
+    ],
+    "total": 77000
+  }
+]
